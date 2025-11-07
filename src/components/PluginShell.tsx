@@ -18,7 +18,7 @@ export default function PluginShell() {
       <div className="w-[420px] min-h-[400px] max-h-[90vh] bg-white border border-neutral-200 rounded-lg shadow-sm overflow-hidden flex flex-col">
         <header className="flex items-center justify-between px-3 py-2 border-b border-gray-300">
           <div className="flex items-center gap-2">
-            <span className="text-sm font-medium">Kreeo Plugin</span>
+            <span className="text-sm font-medium">Auth-STT Plugin Sim</span>
           </div>
           <nav className="flex items-center gap-1 text-xs">
             <button
